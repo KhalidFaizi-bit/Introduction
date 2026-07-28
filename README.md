@@ -20,7 +20,3 @@ I'm currently a **Computer Science Junior at the University of Missouri–St. Lo
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-
-### 📌 Featured Projects
-- **[Project Name 1](./)** – Brief one-line description of what this project does.
-- **[Project Name 2](./)** – Brief one-line description of what this project does.
