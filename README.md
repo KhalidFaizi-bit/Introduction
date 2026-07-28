@@ -8,7 +8,7 @@ I'm currently a **Computer Science Junior at the University of Missouri–St. Lo
 - 🎓 **Education:** B.S. in Computer Science — UMSL (Junior)
 - 💡 **Mindset:** Focused on daily growth, strong fundamentals, and clean code
 - 🔭 **Currently:** Building side projects and deepening my understanding of algorithms & software architecture
-- 📬 **Reach Me:** [LinkedIn](https://linkedin.com/in/your-profile) | [Email](mailto:faizikhalid45@gmail.com)
+- ✉️ **Email:** [faizikhalid45@gmail.com](mailto:faizikhalid45@gmail.com)
 
 ---
 
